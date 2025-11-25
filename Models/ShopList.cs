@@ -1,6 +1,8 @@
-using SQLite; 
+using SQLite;
+using SQLiteNetExtensions.Attributes;
+using System.Collections.Generic;
 
-namespace karina_serbanicaLab7.Models 
+namespace karina_serbanicaLab7.Models
 {
     public class ShopList
     {
@@ -11,5 +13,8 @@ namespace karina_serbanicaLab7.Models
         public string Description { get; set; }
 
         public DateTime Date { get; set; }
+
+        [OneToMany]
+        public List<ListProduct> ListProducts { get; set; }
     }
 }
