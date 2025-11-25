@@ -1,14 +1,29 @@
-﻿namespace karina_serbanicaLab7;
+﻿using System;
+using karina_serbanicaLab7.Data;
+using System.IO;
 
-public partial class App : Application
+namespace karina_serbanicaLab7
 {
-    public App()
+    public partial class App : Application
     {
-        InitializeComponent();
-    }
+        static ShoppingListDatabase database;
 
-    protected override Window CreateWindow(IActivationState? activationState)
-    {
-        return new Window(new AppShell());
+        public static ShoppingListDatabase Database
+        {
+            get
+            {
+                if (database == null)
+                {
+                    database = new ShoppingListDatabase(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ShoppingList.db3"));
+                }
+                return database;
+            }
+        }
+
+        public App()
+        {
+            InitializeComponent();
+            MainPage = new AppShell();
+        }
     }
 }
