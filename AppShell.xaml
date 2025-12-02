@@ -18,6 +18,10 @@
             Route="AboutPage" />
 
         <ShellContent
+            Title="My Shops"
+            ContentTemplate="{DataTemplate local:ShopEntryPage}" />
+
+        <ShellContent
             Title="My Shopping Lists"
             ContentTemplate="{DataTemplate local:ListEntryPage}" />
     </TabBar>

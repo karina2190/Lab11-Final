@@ -13,6 +13,9 @@ namespace karina_serbanicaLab7.Models
         public string Description { get; set; }
 
         public DateTime Date { get; set; }
+        
+        [ForeignKey(typeof(Shop))]
+        public int ShopID { get; set; }
 
         [OneToMany]
         public List<ListProduct> ListProducts { get; set; }
