@@ -5,19 +5,32 @@
              Title="ShopPage">
     <ContentPage.Content>
         <StackLayout Margin="20">
-            <Editor Placeholder="Enter shop name" Margin="20" Text="{Binding ShopName}" HeightRequest="50" />
-            <Editor Placeholder="Enter shop address" Margin="20" Text="{Binding Adress}" HeightRequest="50" />
-            
+            <Editor Placeholder="Enter shop name" 
+                    Margin="20" 
+                    Text="{Binding ShopName}" 
+                    HeightRequest="50" />
+            <Editor Placeholder="Enter shop address" 
+                    Margin="20" 
+                    Text="{Binding Adress}" 
+                    HeightRequest="50" />
+
             <Grid>
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="*" />
                     <ColumnDefinition Width="*" />
                 </Grid.ColumnDefinitions>
-                <Button Text="Save Shop" Grid.Column="0" Clicked="OnSaveButtonClicked" />
-                <Button Text="Show on Map" Grid.Column="1" Clicked="OnShowMapButtonClicked" />
+                <Button Text="Save Shop" 
+                        Grid.Column="0" 
+                        Clicked="OnSaveButtonClicked" />
+                <Button Text="Show on Map" 
+                        Grid.Column="1" 
+                        Clicked="OnShowMapButtonClicked" />
             </Grid>
-            
-            <Button Text="Delete Shop" BackgroundColor="Red" Margin="0,20,0,0" Clicked="OnDeleteButtonClicked"/>
+
+            <Button Text="Delete Shop" 
+                    BackgroundColor="Red" 
+                    Margin="0,20,0,0" 
+                    Clicked="OnDeleteButtonClicked"/>
         </StackLayout>
     </ContentPage.Content>
 </ContentPage>

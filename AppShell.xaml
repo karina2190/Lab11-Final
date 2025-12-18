@@ -8,22 +8,14 @@
 
     <TabBar>
         <ShellContent
-            Title="Welcome"
-            ContentTemplate="{DataTemplate local:MainPage}"
-            Route="MainPage" />
+            Title="Lists"
+            ContentTemplate="{DataTemplate local:ListEntryPage}"
+            Route="ListEntryPage" />
 
         <ShellContent
-            Title="About"
-            ContentTemplate="{DataTemplate local:AboutPage}"
-            Route="AboutPage" />
-
-        <ShellContent
-            Title="My Shops"
-            ContentTemplate="{DataTemplate local:ShopEntryPage}" />
-
-        <ShellContent
-            Title="My Shopping Lists"
-            ContentTemplate="{DataTemplate local:ListEntryPage}" />
+            Title="Shops"
+            ContentTemplate="{DataTemplate local:ShopEntryPage}"
+            Route="ShopEntryPage" />
     </TabBar>
 
 </Shell>

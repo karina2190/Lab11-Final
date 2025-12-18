@@ -1,29 +1,18 @@
-﻿using System;
-using karina_serbanicaLab7.Data;
-using System.IO;
+﻿using karina_serbanicaLab7.Data;
 
-namespace karina_serbanicaLab7
+namespace karina_serbanicaLab7;
+
+public partial class App : Application
 {
-    public partial class App : Application
+    public static ShoppingListDatabase Database { get; private set; }
+
+    // Asa trebuie sa arate constructorul:
+    public App()
     {
-        static ShoppingListDatabase database;
+        InitializeComponent();
 
-        public static ShoppingListDatabase Database
-        {
-            get
-            {
-                if (database == null)
-                {
-                    database = new ShoppingListDatabase(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "ShoppingList.db3"));
-                }
-                return database;
-            }
-        }
-
-        public App()
-        {
-            InitializeComponent();
-            MainPage = new AppShell();
-        }
+        Database = new ShoppingListDatabase(new RestService());
+        
+        MainPage = new AppShell();
     }
 }
